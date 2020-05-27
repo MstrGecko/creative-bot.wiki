@@ -12,17 +12,20 @@ _Code Usage_
 
 `let mainWindow: Electron.BrowserWindow | null;`
 
+
 **loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null. The loginWindow is set to a new BrowserWindow object which is a child of mainWindow. If loginWindow finishes loading then it defines a JavaScript injection as a string and then executes that JavaScript in the oauthWindow.
 
 _Code Usage_
 
 `  let loginWindow: BrowserWindow | null | undefined = null;`
 
+
 **rxEventHandler**: A variable that creates a new BehaviorSubject.
 
 _Code Usage_
 
 `const rxEventHandler = new BehaviorSubject({ name: 'start', data: {} });`
+
 
 **oauthWindowStart**: If no mainWindow then returns void. However if loginWindows exist it attempts to close and set them to null and undefined while catching errors.
 ## startWindows (function)
