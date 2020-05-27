@@ -229,41 +229,61 @@ _Code Usage_
 
 **frame**: A boolean property of the serveWindow function that shows or hides the window border. Set to false by default.
 
+_Code Usage_
+
 ***
 
 **height**: An integer value representing the height of the browser window in pixels. Set to 600 by default.
+
+_Code Usage_
 
 ***
 
 **icon**: A string path pointing to the taskbar icon for the program. File is set to .ico format by default.
 
+_Code Usage_
+
 ***
 
 **pathname**: The string property used by mainWindow.loadURL's url.format function to point to the root document for the application.
+
+_Code Usage_
 
 ***
 
 **protocol**: The string property used by mainWindow.loadURL's url.format function to specify how to access the root document. Set to 'file:' by default.
 
+_Code Usage_
+
 ***
 
 **slashes**: The boolean property used by mainWindow.loadURL's url.format function to specify the URL delimiters. Set to true by default.
+
+_Code Usage_
 
 ***
 
 **webPreferences**: A property to specify functional flags of the Electron window.
 
+_Code Usage_
+
 ***
 
 **devTools**: A boolean property to specify functional devTools on/off in the Electron window.
+
+_Code Usage_
 
 ***
 
 **webSecurity**: A boolean property to specify functional webSecurity on/off in the Electron window.
 
+_Code Usage_
+
 ***
 
 **width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
+
+_Code Usage_
 
 ***
 
