@@ -38,6 +38,14 @@ _Code Usage_
 
 ## startWindows (function)
 **startWindows**: The function that executes the main window. Returns void.
+
+_Code Usage_
+
+`function startWindows():void {`
+  `createWindow();`
+  `//serveWindow();  `
+`};`
+
 ## serveWindow (function)
 **serveWindow**: This function renders a window 600x800px with an icon.
 
