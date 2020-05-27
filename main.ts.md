@@ -16,7 +16,7 @@ _Code Usage_
 
 _JavaScript Injection Usage_
 
-    > const injectJs = `function addStyleString(str) {
+>    const injectJs = `function addStyleString(str) {
 >             var node = document.createElement('style');
 >             node.innerHTML = str;
 >             document.body.appendChild(node);
