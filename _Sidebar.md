@@ -9,4 +9,4 @@
 
 ---\ ---\ chat
 
----\ ---\ ---\
+---\ ---\ ---\ [Chat.tsx](https://github.com/MstrGecko/creative-bot/wiki/Chat.tsx)
