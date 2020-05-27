@@ -1,4 +1,4 @@
 # File Summary
-TO DO: Create a summary.
+This file controls the rendering on the 'Chat' menu tab.
 
 ***
