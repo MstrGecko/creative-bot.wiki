@@ -210,7 +210,7 @@ function serveWindow(): void {
   });
 }
 ```
-<\details>
+</details>
 
 **autoHideMenuBar**: A boolean property of the serveWindow function that automatically hides the menu bar. Set to true by default.
 
