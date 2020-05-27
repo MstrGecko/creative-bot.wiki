@@ -41,10 +41,10 @@ _Code Usage_
 
 _Code Usage_
 
-`function startWindows():void {`
-  `createWindow();`
-  `//serveWindow();  `
-`};`
+'function startWindows():void {
+  createWindow();
+  //serveWindow();  
+};'
 
 ## serveWindow (function)
 **serveWindow**: This function renders a window 600x800px with an icon.
