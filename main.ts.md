@@ -33,4 +33,4 @@ This file controls the rendering of the main program window and sets properties 
 **width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
 
 ## ipcMain.on (function)
-Electron functionality defined in the Electron imports.
+Electron functionality defined in the Electron imports. See: https://www.electronjs.org/docs/api/ipc-main#ipcmainonchannel-listener
