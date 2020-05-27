@@ -12,3 +12,17 @@
 **height**: An integer value representing the height of the browser window in pixels. Set to 600 by default.
 
 **icon**: A string path pointing to the taskbar icon for the program. File is set to .ico format by default.
+
+**pathname**: The string property used by mainWindow.loadURL's url.format function to point to the root document for the application.
+
+**protocol**: The string property used by mainWindow.loadURL's url.format function to specify how to access the root document. Set to 'file:' by default.
+
+**slashes**: The boolean property used by mainWindow.loadURL's url.format function to specify the URL delimiters. Set to true by default.
+
+**webPreferences**: A property to specify functional flags of the Electron window.
+
+**devTools**: A boolean property to specify functional devTools on/off in the Electron window.
+
+**webSecurity**: A boolean property to specify functional webSecurity on/off in the Electron window.
+
+**width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
