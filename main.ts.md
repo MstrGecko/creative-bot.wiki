@@ -1,6 +1,8 @@
 # File Summary
 This file controls the rendering of the main program window and sets properties for its appearance. Additionally it provides a linkage to Electron's functionality.
 
+The main.ts file's function is to start the main Electron application, open all of the required windows, and do housekeeping against edge cases such as OS X rendering.
+
 ***
 
 ## Variables
