@@ -54,7 +54,8 @@ function startWindows():void {
 _Code Usage_
 
 <details>
-  <summary>Click to view serveWindow() function</summary>
+<summary>Click to view serveWindow() function</summary>
+
 ```
 function serveWindow(): void {
   // Create the browser window.
