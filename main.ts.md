@@ -6,7 +6,7 @@ This file controls the rendering of the main program window and sets properties 
 ## Variables
 **mainWindow**: A variable that creates the main Electron window.
 
-**loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null.
+**loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null. The loginWindow is set to a new BrowserWindow object which is a child of mainWindow. If loginWindow finishes loading then it defines a JavaScript injection as a string and then executes that JavaScript in the oauthWindow.
 
 **rxEventHandler**: A variable that creates a new BehaviorSubject.
 
