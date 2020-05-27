@@ -10,6 +10,7 @@ The main.ts file's function is to start the main Electron application, open all 
 
 **loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null. The loginWindow is set to a new BrowserWindow object which is a child of mainWindow. If loginWindow finishes loading then it defines a JavaScript injection as a string and then executes that JavaScript in the oauthWindow.
 
+_JavaScript Injection_
 > const injectJs = `function addStyleString(str) {
         var node = document.createElement('style');
         node.innerHTML = str;
@@ -21,7 +22,7 @@ The main.ts file's function is to start the main Electron application, open all 
     but.addEventListener('click', (e)=>{
       if(first) {but.setAttribute('onclick', '()=>{}');return first = false; setTimeout(() => {first = true}, 7000)};
       e.stopPropagation();
-    })`
+    })`;
 
 **rxEventHandler**: A variable that creates a new BehaviorSubject.
 
