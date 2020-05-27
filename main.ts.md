@@ -9,8 +9,6 @@ This file controls the rendering of the main program window and sets properties 
 **loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null.
 
 **rxEventHandler**: A variable that creates a new BehaviorSubject.
-
-**oauthWindowStart**: 
 ## startWindows (function)
 **startWindows**: The function that executes the main window. Returns void.
 ## serveWindow (function)
@@ -39,4 +37,4 @@ This file controls the rendering of the main program window and sets properties 
 **width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
 
 ## ipcMain.on (function)
-ipcMain has settable channels that can be named in the application. The event channel is the Electron callback system. When a properly formatted event is received the function evokes the BehaviorSubject named rxEventHandler.  See: https://www.electronjs.org/docs/api/ipc-main#ipcmainonchannel-listener
+If ipcRenderer.send sends an IEvent object on the event channel with a name of either openLogin or openLoginStreamer then it opens the oauthWindowStart. However it will feed it an argument of ifStreamer, which is a boolean.
