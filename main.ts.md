@@ -18,7 +18,7 @@ _Code Usage_
 
 _Code Usage_
 
-`  let loginWindow: BrowserWindow | null | undefined = null;`
+`let loginWindow: BrowserWindow | null | undefined = null;`
 
 ***
 
@@ -31,6 +31,11 @@ _Code Usage_
 ***
 
 **oauthWindowStart**: If no mainWindow then returns void. However if loginWindows exist it attempts to close and set them to null and undefined while catching errors.
+
+_Code Usage_
+
+`const oauthWindowStart = (ifStreamer: boolean) => {`
+
 ## startWindows (function)
 **startWindows**: The function that executes the main window. Returns void.
 ## serveWindow (function)
