@@ -239,11 +239,15 @@ _Code Usage_
 
 _Code Usage_
 
+`height: 600,`
+
 ***
 
 **icon**: A string path pointing to the taskbar icon for the program. File is set to .ico format by default.
 
 _Code Usage_
+
+`icon: path.join(__dirname, '.icon-ico/icon.ico')`
 
 ***
 
@@ -251,11 +255,27 @@ _Code Usage_
 
 _Code Usage_
 
+```
+{
+    pathname: path.join(__dirname, './index.html'),
+    protocol: 'file:',
+    slashes: true
+}
+```
+
 ***
 
 **protocol**: The string property used by mainWindow.loadURL's url.format function to specify how to access the root document. Set to 'file:' by default.
 
 _Code Usage_
+
+```
+{
+    pathname: path.join(__dirname, './index.html'),
+    protocol: 'file:',
+    slashes: true
+}
+```
 
 ***
 
@@ -263,11 +283,26 @@ _Code Usage_
 
 _Code Usage_
 
+```
+{
+    pathname: path.join(__dirname, './index.html'),
+    protocol: 'file:',
+    slashes: true
+}
+```
+
 ***
 
 **webPreferences**: A property to specify functional flags of the Electron window.
 
 _Code Usage_
+
+```
+webPreferences: {
+    webSecurity: false,
+    devTools: true
+}
+```
 
 ***
 
@@ -275,17 +310,33 @@ _Code Usage_
 
 _Code Usage_
 
+```
+webPreferences: {
+    webSecurity: false,
+    devTools: true
+}
+```
+
 ***
 
 **webSecurity**: A boolean property to specify functional webSecurity on/off in the Electron window.
 
 _Code Usage_
 
+```
+webPreferences: {
+    webSecurity: false,
+    devTools: true
+}
+```
+
 ***
 
 **width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
 
 _Code Usage_
+
+`width: 800,`
 
 ***
 
