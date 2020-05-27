@@ -53,6 +53,8 @@ function startWindows():void {
 
 _Code Usage_
 
+<details>
+  <summary>Click to view serveWindow() function</summary>
 ```
 function serveWindow(): void {
   // Create the browser window.
@@ -208,6 +210,7 @@ function serveWindow(): void {
   });
 }
 ```
+<\details>
 
 **autoHideMenuBar**: A boolean property of the serveWindow function that automatically hides the menu bar. Set to true by default.
 
