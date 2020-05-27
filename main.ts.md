@@ -1,3 +1,8 @@
+# File Summary
+This file controls the rendering of the main program window and sets properties for its appearance. Additionally it provides a linkage to Electron's functionality.
+
+***
+
 ## Variables
 **mainWindow**: A variable that creates the main Electron window.
 ## startWindows (function)
