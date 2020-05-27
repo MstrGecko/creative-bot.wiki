@@ -41,7 +41,7 @@ _Code Usage_
 
 _Code Usage_
 
-'''
+'''typescript
 function startWindows():void {
   createWindow();
   //serveWindow();  
