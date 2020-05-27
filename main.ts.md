@@ -215,6 +215,10 @@ function serveWindow(): void {
 
 **autoHideMenuBar**: A boolean property of the serveWindow function that automatically hides the menu bar. Set to true by default.
 
+_Code Usage_
+
+`autoHideMenuBar: true,`
+
 **frame**: A boolean property of the serveWindow function that shows or hides the window border. Set to false by default.
 
 **height**: An integer value representing the height of the browser window in pixels. Set to 600 by default.
