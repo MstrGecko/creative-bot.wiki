@@ -38,3 +38,6 @@ This file controls the rendering of the main program window and sets properties 
 
 ## ipcMain.on (function)
 If ipcRenderer.send sends an IEvent object on the event channel with a name of either openLogin or openLoginStreamer then it opens the oauthWindowStart. However it will feed it an argument of ifStreamer, which is a boolean.
+
+## oauthWindowStart (function)
+If no mainWindow then returns void. However if loginWindows exist it attempts to close and set them to null and undefined while catching errors.
