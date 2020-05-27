@@ -1,10 +1,9 @@
 Welcome to the creative-bot wiki!
 
 # Starting Points
-*main.ts
-**rxEventHandler - appears to provide actionable data
-**createWindow - appear to provide a visual interface
-creates the main electron window, which spawns the react project
+main.ts
+rxEventHandler - appears to provide actionable data
+createWindow - appear to provide a visual interface (creates the main electron window, which spawns the react project)
 
 ## Behavior Subjects
 Events are handled via react js behavior subjects.
