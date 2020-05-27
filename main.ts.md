@@ -5,6 +5,8 @@ This file controls the rendering of the main program window and sets properties 
 
 ## Variables
 **mainWindow**: A variable that creates the main Electron window.
+
+**loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null.
 ## startWindows (function)
 **startWindows**: The function that executes the main window. Returns void.
 ## serveWindow (function)
