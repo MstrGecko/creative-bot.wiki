@@ -26,3 +26,5 @@
 **webSecurity**: A boolean property to specify functional webSecurity on/off in the Electron window.
 
 **width**: An integer value representing the width of the browser window in pixels. Set to 800 by default.
+
+## ipcMain.on (function)
