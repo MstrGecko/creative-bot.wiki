@@ -10,6 +10,19 @@ The main.ts file's function is to start the main Electron application, open all 
 
 **loginWindow**: A variable that sets the loginWindow to be either a BrowserWindow, null, or if undefined then set to null. The loginWindow is set to a new BrowserWindow object which is a child of mainWindow. If loginWindow finishes loading then it defines a JavaScript injection as a string and then executes that JavaScript in the oauthWindow.
 
+> const injectJs = `function addStyleString(str) {
+        var node = document.createElement('style');
+        node.innerHTML = str;
+        document.body.appendChild(node);
+    }
+    addStyleString('.container{ max-height: 100vh !important; overflow-y: auto !important;height:min-content;display:block;}.login-card{width: 712px !important}.author-section{display:flex; flex-wrap: wrap;}.author-section > p.author-section-item {flex:1;min-width: 200px;}');
+    let but = document.getElementsByClassName('login-form-button')[0];
+    let first = true;
+    but.addEventListener('click', (e)=>{
+      if(first) {but.setAttribute('onclick', '()=>{}');return first = false; setTimeout(() => {first = true}, 7000)};
+      e.stopPropagation();
+    })`
+
 **rxEventHandler**: A variable that creates a new BehaviorSubject.
 
 **oauthWindowStart**: If no mainWindow then returns void. However if loginWindows exist it attempts to close and set them to null and undefined while catching errors.
