@@ -231,6 +231,8 @@ _Code Usage_
 
 _Code Usage_
 
+`frame: false,`
+
 ***
 
 **height**: An integer value representing the height of the browser window in pixels. Set to 600 by default.
