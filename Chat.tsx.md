@@ -337,6 +337,18 @@ export const Chat = ({ chat }: { chat: {}[] }): React.ReactElement => {
 
 _Code Usage_
 
+```
+const ChatMessages = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  & > div {
+    flex: 1;
+  }
+  overflow: auto;
+  margin-bottom: 45px;
+`;
+```
+
 ***
 
 **CurrentlyConnected**:
