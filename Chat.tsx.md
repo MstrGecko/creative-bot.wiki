@@ -355,6 +355,16 @@ const ChatMessages = styled.div`
 
 _Code Usage_
 
+```
+const CurrentlyConnected = styled.div`
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: min-content;
+`;
+```
+
 ***
 
 **ScrollTo**:
