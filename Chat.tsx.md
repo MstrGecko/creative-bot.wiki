@@ -8,6 +8,8 @@ This file controls the rendering on the 'Chat' menu tab.
 
 _Code Usage_
 
+`let AllMessages: IChatObject[] = [];`
+
 ***
 
 **Chat**:
